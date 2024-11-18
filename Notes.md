@@ -52,3 +52,41 @@ Remove these methods from the Mesh3D class.
 * PlanarVertexMidEdgeCenterModifier
 * PokeFacesModifier
 * QuadsToTrianglesModifier
+
+## Mesh Modifier Descriptions
+
+### Basic Modifiers
+* **BendModifier:** Bends the mesh along a specified axis.
+* **BevelEdgesModifier:** Creates a bevel along the edges of the mesh.
+* **BevelFacesModifier:** Creates a bevel around the faces of the mesh.
+* **BevelVerticesModifier:** Creates a bevel around the vertices of the mesh.
+* **CenterAtModifier:** Centers the mesh at a specific point.
+* **CrocodileModifier:** 
+* **ExtrudeModifier:** Extrudes the faces of the mesh along their normals.
+* **FitToAABBModifier:** Scales and **/translates???/** the mesh to fit within an axis-aligned bounding box.
+* **FlipFacesModifier:** Flips the orientation of the faces of the mesh.
+* **HolesModifier:** Creates holes in the mesh.
+* **InsetModifier:** Insets the faces of the mesh inward.
+* **NoiseModifier:** Adds noise to the vertex positions of the mesh. **Normals!**
+* **PushPullModifier:** Pushes or pulls the faces of the mesh along their normals.
+* **RemoveDoubleVerticesModifier:** Removes duplicate vertices from the mesh.
+* **RotateXModifier:** Rotates the mesh around the X-axis.
+* **RotateYModifier:** Rotates the mesh around the Y-axis.
+* **RotateZModifier:** Rotates the mesh around the Z-axis.
+* **ScaleModifier:** Scales the mesh uniformly or non-uniformly.
+* **SmoothModifier:** Smoothes the mesh by averaging vertex positions. **???**
+* **SolidifyModifier:** Adds thickness to the faces of the mesh.
+* **SpherifyModifier:** Spherifies the mesh.
+* **TranslateModifier:** Translates the mesh.
+* **WireframeModifier:** Converts the mesh to a wireframe representation. **???**
+
+### Subdivision Modifiers
+* **CatmullClarkModifier:** Subdivides the mesh using the Catmull-Clark subdivision scheme.
+* **DooSabinModifier:** Subdivides the mesh using the Doo-Sabin subdivision scheme.
+* **LinearSubdivisionModifier:** Subdivides the mesh using a linear subdivision scheme.
+* **PlanarMidEdgeCenterModifier:** Subdivides the mesh by splitting edges and connecting their midpoints.
+* **PlanarMidEdgeModifier:** Subdivides the mesh by splitting edges and connecting their midpoints to the face centroids.
+* **PlanarVertexCenterModifier:** Subdivides the mesh by connecting vertices to face centroids.
+* **PlanarVertexMidEdgeCenterModifier:** Subdivides the mesh by connecting vertices, edge midpoints, and face centroids.
+* **PokeFacesModifier:** Adds a vertex to the center of each face.
+* **QuadsToTrianglesModifier:** Converts quad faces to triangles.
