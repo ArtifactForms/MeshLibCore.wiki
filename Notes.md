@@ -1,4 +1,5 @@
-The ScaleModifier has the potential for parallelism.
+* The ScaleModifier has the potential for parallelism.
+* The ScaleModifier does not need to scale if scale = 1
 
 ## Refactoring Plan: Mesh3D Class
 
