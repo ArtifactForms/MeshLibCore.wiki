@@ -1,5 +1,6 @@
 * The ScaleModifier has the potential for parallelism.
 * The ScaleModifier does not need to scale if scale = 1
+* Provide seed for the NoiseModifier -> testing
 
 ## Refactoring Plan: Mesh3D Class
 
@@ -15,3 +16,28 @@ subdivision, etc.
 * **Refactor Existing Operations:**
 Convert existing modification methods (e.g., rotateX, scale) into MeshModifier classes.
 Remove these methods from the Mesh3D class.
+
+## Modifier
+* BendModifier
+* BevelEdgesModifier
+* BevelFacesModifier
+* BevelVerticesModifier
+* CenterAtModifier
+* CrocodileModifier
+* ExtrudeModifier
+* FitToAABBModifier
+* FlipFacesModifier
+* HolesModifier
+* InsetModifier
+* NoiseModifier
+* PushPullModifier
+* RemoveDoubleVerticesModifier (Needs rework)
+* RotateXModifier
+* RotateYModifier
+* RotateZModifier
+* ScaleModifier
+* SmoothModifier
+* SolidifyModifier
+* SpherifyModifier
+* TranslateModifier
+* WireframeModifier
