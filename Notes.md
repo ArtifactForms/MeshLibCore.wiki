@@ -17,7 +17,7 @@ subdivision, etc.
 Convert existing modification methods (e.g., rotateX, scale) into MeshModifier classes.
 Remove these methods from the Mesh3D class.
 
-## Modifier
+## Modifiers
 * BendModifier
 * BevelEdgesModifier
 * BevelFacesModifier
@@ -41,3 +41,14 @@ Remove these methods from the Mesh3D class.
 * SpherifyModifier
 * TranslateModifier
 * WireframeModifier
+
+## Subdivision Modifiers
+* CatmullClarkModifier
+* DooSabinModifier
+* LinearSubdivisionModifier
+* PlanarMidEdgeCenterModifier
+* PlanarMidEdgeModifier
+* PlanarVertexCenterModifier
+* PlanarVertexMidEdgeCenterModifier
+* PokeFacesModifier
+* QuadsToTrianglesModifier
