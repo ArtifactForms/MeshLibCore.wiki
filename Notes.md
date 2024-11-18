@@ -1,1 +1,16 @@
 The ScaleModifier has the potential for parallelism.
+
+## Refactoring Plan: Mesh3D Class
+
+* **Goal**
+To improve the extensibility, maintainability, and testability of the 
+Mesh3D class by applying the Open-Closed Principle.
+
+* **Approach**
+**Identify Modification Operations:** Identify all operations that 
+modify the mesh, such as rotation, scaling, translation, smoothing,
+subdivision, etc.
+
+* **Refactor Existing Operations:**
+Convert existing modification methods (e.g., rotateX, scale) into MeshModifier classes.
+Remove these methods from the Mesh3D class.
