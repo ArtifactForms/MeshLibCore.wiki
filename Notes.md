@@ -1,0 +1,1 @@
+The ScaleModifier has the potential for parallelism.
