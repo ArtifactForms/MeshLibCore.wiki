@@ -1,6 +1,7 @@
 * The ScaleModifier has the potential for parallelism.
 * The ScaleModifier does not need to scale if scale = 1
 * Provide seed for the NoiseModifier -> testing
+* The TranslateModifier does not need to translate if deltaX == deltaY == deltaZ == 0
 
 ## Refactoring Plan: Mesh3D Class
 
