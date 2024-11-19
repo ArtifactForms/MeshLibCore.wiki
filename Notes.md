@@ -91,3 +91,7 @@ Remove these methods from the Mesh3D class.
 * **PlanarVertexMidEdgeCenterModifier:** Subdivides the mesh by connecting vertices, edge midpoints, and face centroids.
 * **PokeFacesModifier:** Adds a vertex to the center of each face.
 * **QuadsToTrianglesModifier:** Converts quad faces to triangles.
+
+### Dev Diary
+11-19-2024
+* Unit testing of TranslateModifier
