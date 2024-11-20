@@ -85,4 +85,5 @@ Remove these methods from the Mesh3D class.
 * Removed the getSelection(String tag) from the mesh class. It exists as face selection option already and it is not used within the library.
 * Removed rotateX from the mesh class
 * Format changes of the README.md according to max line length = 80
+* Let's have some fund and implement a low poly barrel creator based on Grant Abbitts tutorial: https://www.youtube.com/watch?v=0jWLjAaIEMg&t=450s
 
