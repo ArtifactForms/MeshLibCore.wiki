@@ -87,3 +87,25 @@ Remove these methods from the Mesh3D class.
 * Format changes of the README.md according to max line length = 80
 * Let's have some fun and implement a low poly barrel creator based on Grant Abbitts tutorial: https://www.youtube.com/watch?v=0jWLjAaIEMg&t=450s
 
+Dev Diary
+
+Today, I decided to not only test and refactor my library but also actively expand it. Specifically, I implemented a new MeshCreator focused on procedural assets. I used a Blender tutorial by Grant Abbitt (https://www.youtube.com/watch?v=0jWLjAaIEMg&t=450s) as a reference to create a low-poly barrel.
+
+My goal was to procedurally generate this asset using my library, thus expanding it and honing my skills. This approach offers several advantages:
+
+* **Learning Process:** It forces me to think creatively about how to achieve the desired result using the existing tools in my library.
+* **Documentation:** I can document my development process and share my solutions with others.
+* **Enjoyment:** It's simply fun to actively use the library and create something new.
+
+**First Steps:**
+
+I watched the tutorial carefully and considered how to implement the individual steps using my library. Initially, I focused on the simpler variant and omitted details like indentations.
+
+**Implementation:**
+
+First, I defined the parameters that describe my barrel:
+
+* Cylinder: Number of segments, radius
+* Metal Rings: Height, thickness
+* Wooden Part: Height of the bottom, middle, and top sections
+
