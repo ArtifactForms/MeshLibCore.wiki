@@ -95,3 +95,26 @@ Remove these methods from the Mesh3D class.
 ### Dev Diary
 11-19-2024
 * Unit testing of TranslateModifier
+
+### Dev Diary
+11-18-2024
+* **Goal:** Further refactoring of the mesh class following the refactoring plan.
+* Removed the update face normals method from the mesh class. Implemented a new modifier **UpdateFaceNormalsModifier**
+* Removed the scaled copy from the mesh class
+* The scaled copy should live as own creator class. The current implementation was wrong anyways, caus it did not copy face attributes.
+
+//  public Mesh3D scaledCopy(Vector3f scale) {
+//  Mesh3D copy = new Mesh3D();
+//  List<Vector3f> vertices = copy.vertices;
+//  List<Face3D> faces = copy.faces;
+//
+//  for (Vector3f v : this.vertices)
+//      vertices.add(new Vector3f(v).multLocal(scale));
+//
+//  for (Face3D f : this.faces)
+//      faces.add(new Face3D(f));
+//
+//  return copy;
+//}
+
+
