@@ -18,42 +18,6 @@ subdivision, etc.
 Convert existing modification methods (e.g., rotateX, scale) into MeshModifier classes.
 Remove these methods from the Mesh3D class.
 
-## Modifiers
-* BendModifier
-* BevelEdgesModifier
-* BevelFacesModifier
-* BevelVerticesModifier
-* CenterAtModifier
-* CrocodileModifier
-* ExtrudeModifier
-* FitToAABBModifier
-* FlipFacesModifier
-* HolesModifier
-* InsetModifier
-* NoiseModifier
-* PushPullModifier
-* RemoveDoubleVerticesModifier (Needs rework)
-* RotateXModifier
-* RotateYModifier
-* RotateZModifier
-* ScaleModifier
-* SmoothModifier
-* SolidifyModifier
-* SpherifyModifier
-* TranslateModifier
-* WireframeModifier
-
-## Subdivision Modifiers
-* CatmullClarkModifier
-* DooSabinModifier
-* LinearSubdivisionModifier
-* PlanarMidEdgeCenterModifier
-* PlanarMidEdgeModifier
-* PlanarVertexCenterModifier
-* PlanarVertexMidEdgeCenterModifier
-* PokeFacesModifier
-* QuadsToTrianglesModifier
-
 ## Mesh Modifier Descriptions
 
 ### Basic Modifiers
@@ -79,6 +43,7 @@ Remove these methods from the Mesh3D class.
 * **SolidifyModifier:** Adds thickness to the faces of the mesh.
 * **SpherifyModifier:** Spherifies the mesh.
 * **TranslateModifier:** Translates the mesh.
+* **UpdateFaceNormalsModifier** Updates the face normals of the mesh.
 * **WireframeModifier:** Converts the mesh to a wireframe representation. **???**
 
 ### Subdivision Modifiers
