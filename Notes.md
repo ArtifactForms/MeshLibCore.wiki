@@ -84,4 +84,5 @@ Remove these methods from the Mesh3D class.
 
 * Removed the getSelection(String tag) from the mesh class. It exists as face selection option already and it is not used within the library.
 * Removed rotateX from the mesh class
+* Format changes of the README.md according to max line length = 80
 
