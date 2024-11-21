@@ -75,3 +75,44 @@ https://docs.blender.org/manual/en/4.1//addons/add_mesh/mesh_extra_objects.html
 **Call to Action:**
 
 As I continue to explore and develop the library, I'll keep adding resources and explanations to this document. Feel free to contribute if you have any relevant information or suggestions!
+
+## Knowledge for future features
+
+**MTL File Format Specification**
+
+An MTL file, or Material Template Library file, is a text-based file format used to define the material properties of 3D objects. It's often used in conjunction with the OBJ file format, which defines the geometry of the object.
+
+**Basic Structure:**
+
+An MTL file consists of a series of keywords and values, defining properties like color, texture maps, and illumination models. Here's a breakdown of the common keywords:
+
+```
+newmtl material_name
+    Ka r g b  # Ambient color
+    Kd r g b  # Diffuse color
+    Ks r g b  # Specular color
+    Ns  n     # Specular exponent
+    Tr  f     # Transparency
+    illum  i  # Illumination model
+    map_Ka file_name  # Ambient texture map
+    map_Kd file_name  # Diffuse texture map
+    map_Ks file_name  # Specular texture map
+    map_Ns file_name  # Specular exponent map
+    map_d file_name  # Alpha map
+```
+
+**Explanation of Keywords:**
+* **newmtl material_name:** Defines a new material with the specified name.
+* **Ka r g b:** Sets the ambient color of the material.
+* **Kd r g b:** Sets the diffuse color of the material.
+* **Ks r g b:** Sets the specular color of the material.
+* **Ns n:** Sets the specular exponent, which controls the shininess of the material.
+* **Tr f:** Sets the transparency of the material.
+* **illum i:** Sets the illumination model, which determines how light interacts with the material. Common values are 1 (diffuse) and 2 (specular).
+* **map_Ka, map_Kd, map_Ks, map_Ns, map_d:** Specifies the file paths for texture maps that modify the corresponding material properties.
+
+**Additional Notes:**
+* Comments: Lines beginning with # are treated as comments.
+* Whitespace: Whitespace (spaces and tabs) is used to separate keywords and values.
+* File Paths: Texture file paths can be relative or absolute.
+* Material Libraries: Multiple materials can be defined within a single MTL file.
