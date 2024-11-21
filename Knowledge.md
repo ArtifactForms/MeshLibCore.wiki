@@ -46,7 +46,7 @@ https://mathworld.wolfram.com/DualPolyhedron.html
 
 related to: ```mesh.creator.special.DualCreator```
 
-**Antiprism**
+**Antiprism:**
 
 https://en.wikipedia.org/wiki/Antiprism
 
@@ -62,7 +62,7 @@ related to: ```mesh.creator.special.AntiprismCreator```
 
 ## Surfaces
 
-**Möbius strip**
+**Möbius Strip:**
 
 https://en.wikipedia.org/wiki/M%C3%B6bius_strip
 
