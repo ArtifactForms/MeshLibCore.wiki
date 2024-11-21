@@ -110,3 +110,9 @@ First, I defined the parameters that describe my barrel:
 * Metal Rings: Height, thickness
 * Wooden Part: Height of the bottom, middle, and top sections
 
+### Dev Diary
+11-20-2024
+* Further refactoring of the Mesh3D class
+* Further refactoring of the Mesh3DUtil class
+* Started knowledge collection
+
