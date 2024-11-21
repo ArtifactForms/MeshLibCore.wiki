@@ -44,6 +44,8 @@ https://en.wikipedia.org/wiki/Dual_polyhedron
 
 https://mathworld.wolfram.com/DualPolyhedron.html
 
+related to: ```mesh.creator.special.DualCreator```
+
 **Antiprism**
 
 https://en.wikipedia.org/wiki/Antiprism
