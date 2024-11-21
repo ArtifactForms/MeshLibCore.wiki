@@ -72,6 +72,10 @@ The functionality included within ```.mesh.creator.beam.*``` was heavily inspire
 
 https://docs.blender.org/manual/en/4.1//addons/add_mesh/mesh_extra_objects.html
 
+## Wavefront OBJ
+
+https://en.wikipedia.org/wiki/Wavefront_.obj_file
+
 **Call to Action:**
 
 As I continue to explore and develop the library, I'll keep adding resources and explanations to this document. Feel free to contribute if you have any relevant information or suggestions!
