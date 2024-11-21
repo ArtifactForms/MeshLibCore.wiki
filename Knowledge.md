@@ -54,6 +54,12 @@ https://mathworld.wolfram.com/Antiprism.html
 
 * **Ported Cube:** [https://www.youtube.com/playlist?list=PL3Aot9dMXzXZ21MXAzvirExu0sfsWWSHT](https://www.google.com/url?sa=E&source=gmail&q=https://www.youtube.com/playlist?list=PL3Aot9dMXzXZ21MXAzvirExu0sfsWWSHT)
 
+## Surfaces
+
+**Möbius strip**
+
+https://en.wikipedia.org/wiki/M%C3%B6bius_strip
+
 **Call to Action:**
 
 As I continue to explore and develop the library, I'll keep adding resources and explanations to this document. Feel free to contribute if you have any relevant information or suggestions!
