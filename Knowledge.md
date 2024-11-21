@@ -38,6 +38,8 @@ https://en.wikipedia.org/wiki/Catalan_solid
 
 https://en.wikipedia.org/wiki/Conway_polyhedron_notation
 
+related to: ```mesh.conway```
+
 **Dual Polyhedron:** 
 
 https://en.wikipedia.org/wiki/Dual_polyhedron
