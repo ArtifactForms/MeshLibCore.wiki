@@ -50,6 +50,8 @@ https://en.wikipedia.org/wiki/Antiprism
 
 https://mathworld.wolfram.com/Antiprism.html
 
+related to: ```mesh.creator.special.AntiprismCreator```
+
 ## Specific Implementations:
 
 * **Ported Cube:** 
