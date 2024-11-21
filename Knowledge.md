@@ -116,3 +116,5 @@ newmtl material_name
 * Whitespace: Whitespace (spaces and tabs) is used to separate keywords and values.
 * File Paths: Texture file paths can be relative or absolute.
 * Material Libraries: Multiple materials can be defined within a single MTL file.
+
+https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library
