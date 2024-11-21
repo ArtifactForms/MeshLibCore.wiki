@@ -64,7 +64,7 @@ https://en.wikipedia.org/wiki/M%C3%B6bius_strip
 
 ## Blender Adaptions
 
-The .mesh.creator.beam functionality within the library was heavily inspired by the "Add Mesh: Extra Objects" addon in Blender. By analyzing the behavior and implementation of the beam creation tool within this addon, I was able to port and adapt the core concepts to the .mesh.creator framework. This approach allowed me to create a similar, yet integrated, beam creation tool within my library.
+The functionality included within ```.mesh.creator.beam.*``` was heavily inspired by the "Add Mesh: Extra Objects" addon in Blender. By analyzing the behavior and implementation of the beam creation tool within this addon, I was able to port and adapt the core concepts to the .mesh.creator framework. This approach allowed me to create a similar, yet integrated, beam creation tool within my library.
 
 https://docs.blender.org/manual/en/4.1//addons/add_mesh/mesh_extra_objects.html
 
