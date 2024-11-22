@@ -203,6 +203,18 @@ https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library
 
 ## The Beauty of Bézier Curves
 
-https://www.youtube.com/watch?v=aVwxzDHniEw
+**Looking to learn about Bézier curves?** This breakdown might be just what you need! Freya Holmér's video, "The Beauty of Bézier Curves," offers a clear, engaging, and visually rich explanation of the topic.
+
+Here's why I recommend it:
+
+**Easy to Follow:** The video is presented in a way that makes understanding Bézier curves accessible.
+**Entertaining:** Learning doesn't have to be dry! This video uses animation and visuals to keep you engaged.
+**Visually Rich:** The animations and graphics effectively illustrate complex concepts.
+
+Overall, Freya Holmér's video is an excellent starting point for anyone wanting to delve into the world of Bézier curves.
+
+**Bonus:** Here's the link to the video for your convenience:
+
+[The Beauty of Bézier Curves](https://www.youtube.com/watch?v=aVwxzDHniEw)
 
 
