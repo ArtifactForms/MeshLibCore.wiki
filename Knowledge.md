@@ -200,3 +200,9 @@ newmtl material_name
 * Material Libraries: Multiple materials can be defined within a single MTL file.
 
 https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library
+
+## The Beauty of Bézier Curves
+
+https://www.youtube.com/watch?v=aVwxzDHniEw
+
+
