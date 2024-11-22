@@ -6,6 +6,10 @@ To address this, I'm creating this document to compile my primary learning resou
 
 **Core Concepts and Resources**
 
+A foundational resource for my learning journey was the Fall 2009 UC Davis Computer Graphics lecture series, available as a comprehensive playlist on the UC Davis Academics YouTube channel. You can find the playlist here:
+
+https://www.youtube.com/watch?v=01YSK5gIEYQ&list=PL_w_qWAQZtAZhtzPI5pkAtcUVgmzdAP8g&index=1
+
 ## Common 3D Primitives
 
 3D primitives are the fundamental building blocks of 3D modeling. These basic shapes can be combined, modified, and textured to create complex 3D objects. Here are some of the most common 3D primitives:
