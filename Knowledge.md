@@ -84,6 +84,14 @@ https://de.wikipedia.org/wiki/Catmull%E2%80%93Clark_Subdivision_Surface
 
 https://en.wikipedia.org/wiki/Doo%E2%80%93Sabin_subdivision_surface
 
+## Loop Subdivision
+
+**Subdivision:** Each triangle in the mesh is subdivided into four smaller triangles.
+**Vertex Calculation:** New positions are calculated for both the original vertices and the newly created vertices.
+**Original Vertices:** Their positions are updated based on a weighted average of their neighboring vertices.
+**New Vertices:** Their positions are calculated based on the positions of the vertices of the triangle they belong to.
+**Repeat:** This process is repeated multiple times, with each iteration creating a smoother and more detailed surface.
+
 ## Polyhedral Geometry:
 
 **Platonic Solids:** These regular polyhedra form the basis for many 3D models, including the icosahedron, which is often used as a starting point for spherical meshes.
