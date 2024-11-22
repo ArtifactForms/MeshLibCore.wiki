@@ -207,9 +207,9 @@ https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library
 
 Here's why I recommend it:
 
-**Easy to Follow:** The video is presented in a way that makes understanding Bézier curves accessible.
-**Entertaining:** Learning doesn't have to be dry! This video uses animation and visuals to keep you engaged.
-**Visually Rich:** The animations and graphics effectively illustrate complex concepts.
+* **Easy to Follow:** The video is presented in a way that makes understanding Bézier curves accessible.
+* **Entertaining:** Learning doesn't have to be dry! This video uses animation and visuals to keep you engaged.
+* **Visually Rich:** The animations and graphics effectively illustrate complex concepts.
 
 Overall, Freya Holmér's video is an excellent starting point for anyone wanting to delve into the world of Bézier curves.
 
