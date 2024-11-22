@@ -4,6 +4,10 @@ While working on the library project, I didn't document my learning process as c
 
 To address this, I'm creating this document to compile my primary learning resources and gradually construct a knowledge base specifically for my 3D library. It will serve as a central hub for understanding the key concepts and functionalities within the library.
 
+**Call to Action:**
+
+As I continue to explore and develop the library, I'll keep adding resources and explanations to this document. Feel free to contribute if you have any relevant information or suggestions!
+
 **Core Concepts and Resources**
 
 A foundational resource for my learning journey was the Fall 2009 UC Davis Computer Graphics lecture series, available as a comprehensive playlist on the UC Davis Academics YouTube channel. You can find the playlist here:
@@ -153,10 +157,6 @@ https://docs.blender.org/manual/en/4.1//addons/add_mesh/mesh_extra_objects.html
 ## Wavefront OBJ
 
 https://en.wikipedia.org/wiki/Wavefront_.obj_file
-
-**Call to Action:**
-
-As I continue to explore and develop the library, I'll keep adding resources and explanations to this document. Feel free to contribute if you have any relevant information or suggestions!
 
 ## Knowledge for future features
 
