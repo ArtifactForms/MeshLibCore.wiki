@@ -67,8 +67,11 @@ Understanding the principles of subdivision surfaces is crucial for creating smo
 
 * Loop
 * Butterfly
-* Catmull-Clark ```mesh.modifier.subdivision.CatmullClarkModifier```
-* Doo-Sabin related to: ```mesh.modifier.subdivision.DooSabinModifier```
+* Catmull-Clark 
+* Doo-Sabin 
+
+related to: ```mesh.modifier.subdivision.CatmullClarkModifier```
+related to: ```mesh.modifier.subdivision.DooSabinModifier```
 
 **Subdivision Surfaces (Part 1 & 2):**
 
