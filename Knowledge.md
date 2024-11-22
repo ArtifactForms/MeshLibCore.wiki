@@ -63,6 +63,8 @@ related to: ```mesh.creator.primitives.SegmentedCylinderCreator```
 
 Understanding the principles of subdivision surfaces is crucial for creating smooth, organic shapes. 
 
+** Subdivision Schemes**
+
 * Loop
 * Butterfly
 * Catmull-Clark
