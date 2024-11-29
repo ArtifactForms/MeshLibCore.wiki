@@ -223,6 +223,8 @@ Overall, Freya Holmér's video is an excellent starting point for anyone wanting
 
 https://en.wikipedia.org/wiki/Skeletal_animation
 
+https://garagefarm.net/blog/skeletal-animation-a-comprehensive-guide
+
 **Core Components:**
 
 **Skeletal Hierarchy:**
