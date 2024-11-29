@@ -4,6 +4,23 @@
 * The TranslateModifier does not need to translate if deltaX == deltaY == deltaZ == 0
 * Implement Snap to ground modifier
 
+**Some Considerations for Future Features**
+
+### Mesh Modifiers
+
+**Bending Modifiers:**
+* Currently, we have a `BendModifier` that bends the mesh along the X-axis.
+* Consider implementing modifiers for bending along the Y and Z axes as well.
+
+**Noise Modifier:**
+* The current `NoiseModifier` uses random noise.
+* We could explore other noise types, such as Perlin noise and Simplex noise, to provide more diverse and controllable noise effects.
+* To ensure consistent results and facilitate testing, we could introduce a seed parameter to the `NoiseModifier`.
+
+**Basic Transformations:**
+* We have a `ScaleModifier` for scaling along the X, Y, and Z axes.
+* For convenience, we could add dedicated modifiers for rotations around individual axes: `RotateXModifier`, `RotateYModifier`, and `RotateZModifier`.
+
 ## Refactoring Plan: Mesh3D Class
 
 * **Goal**
