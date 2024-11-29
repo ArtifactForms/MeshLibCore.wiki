@@ -221,6 +221,8 @@ Overall, Freya Holmér's video is an excellent starting point for anyone wanting
 
 # Implementing Skeletal Animation
 
+https://en.wikipedia.org/wiki/Skeletal_animation
+
 **Core Components:**
 
 **Skeletal Hierarchy:**
