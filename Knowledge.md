@@ -219,4 +219,22 @@ Overall, Freya Holmér's video is an excellent starting point for anyone wanting
 
 [The Beauty of Bézier Curves](https://www.youtube.com/watch?v=aVwxzDHniEw)
 
+# Implementing Skeletal Animation
 
+**Core Components:**
+
+**Skeletal Hierarchy:**
+
+* A hierarchical structure of bones, representing the skeletal structure of a character or object.   
+* Each bone has a transformation matrix (rotation, translation, and scale) that defines its position and orientation in space.
+
+**Skinning:**
+
+* Assigning weights to each vertex, indicating the influence of different bones on that vertex.
+* This allows for smooth deformations and blending between bone transformations.
+
+**Animation:**
+
+* Keyframes: Defining the position and rotation of bones at specific points in time.
+* Interpolation: Calculating intermediate bone transformations between keyframes.
+* Blending: Combining the transformations of multiple bones to determine the final transformation of a vertex.
