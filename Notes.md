@@ -1,3 +1,4 @@
+* The FlipFacesModifier has the potential for parallelism.
 * The ScaleModifier has the potential for parallelism.
 * The ScaleModifier does not need to scale if scale = 1
 * Provide seed for the NoiseModifier -> testing
