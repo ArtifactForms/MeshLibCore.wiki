@@ -246,3 +246,14 @@ https://garagefarm.net/blog/skeletal-animation-a-comprehensive-guide
 * Keyframes: Defining the position and rotation of bones at specific points in time.
 * Interpolation: Calculating intermediate bone transformations between keyframes.
 * Blending: Combining the transformations of multiple bones to determine the final transformation of a vertex.
+
+# Implementing a Taper Modifier
+
+The Blender Manual describes the taper option of it's Simple Deform modifier as follows:
+
+> Taper
+> Linearly scales along the specified Axis. The scaling factor is weighted by the distance from the origin of the object in the deform axis. No scaling 
+> occurs in the plane of the origin of the object. The maximum scaling occurs at the vertices that are furthest away from the local origin. This can be a > positive or negative scaling, depending on the location of the origin. If the local origin is within the object, the deformed object appears tapered.
+
+https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/simple_deform.html
+ 
