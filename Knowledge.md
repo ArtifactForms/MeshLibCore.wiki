@@ -130,6 +130,10 @@ https://mathworld.wolfram.com/DualPolyhedron.html
 
 related to: ```mesh.creator.special.DualCreator```
 
+**Goldberg Polyhedron**
+
+https://en.wikipedia.org/wiki/Goldberg_polyhedron
+
 **Antiprism:**
 
 https://en.wikipedia.org/wiki/Antiprism
