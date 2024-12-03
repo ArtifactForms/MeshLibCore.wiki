@@ -223,7 +223,7 @@ Overall, Freya Holmér's video is an excellent starting point for anyone wanting
 
 [The Beauty of Bézier Curves](https://www.youtube.com/watch?v=aVwxzDHniEw)
 
-# Implementing Skeletal Animation
+## Implementing Skeletal Animation
 
 https://en.wikipedia.org/wiki/Skeletal_animation
 
@@ -247,7 +247,7 @@ https://garagefarm.net/blog/skeletal-animation-a-comprehensive-guide
 * Interpolation: Calculating intermediate bone transformations between keyframes.
 * Blending: Combining the transformations of multiple bones to determine the final transformation of a vertex.
 
-# Implementing a Taper Modifier
+## Implementing a Taper Modifier
 
 The Blender Manual describes the taper option of it's Simple Deform modifier as follows:
 
@@ -256,4 +256,33 @@ The Blender Manual describes the taper option of it's Simple Deform modifier as 
 > occurs in the plane of the origin of the object. The maximum scaling occurs at the vertices that are furthest away from the local origin. This can be a > positive or negative scaling, depending on the location of the origin. If the local origin is within the object, the deformed object appears tapered.
 
 https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/simple_deform.html
+
+## Thoughts
+
+**Advanced Modifiers:**
+
+* **BendTwistModifier:** Combines bending and twisting along a specified axis.
+* **FractureModifier:** Fractures the mesh into smaller pieces based on specified criteria.
+* **MorphModifier:** Morphs the mesh between multiple target shapes.
+* **SkinModifier:** Creates a skin around a skeleton of bones.
+* **UVProjectionModifier:** Projects UV coordinates onto the mesh.
+* **VertexPaintModifier:** Paints colors onto the vertices of the mesh.
+
+**Procedural Modifiers:**
+
+* **LSystemModifier:** Generates complex shapes based on Lindenmayer systems.
+* **NoiseDisplaceModifier:** Displaces vertices based on noise patterns.
+* **VoronoiFractureModifier:** Fractures the mesh based on Voronoi diagrams.
+
+**Physics-Based Modifiers:**
+
+* **ClothModifier:** Simulates cloth dynamics.
+* **FluidModifier:** Simulates fluid dynamics.
+* **SoftBodyModifier:** Simulates soft body dynamics.
+
+**Other Creative Modifiers:**
+
+* **PixelateModifier:** Pixelates the mesh.
+* **TessellateModifier:** Tessellates the mesh into smaller polygons.
+* **TwistModifier:** Twists the mesh along a specified axis.
  
