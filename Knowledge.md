@@ -78,6 +78,8 @@ related to: ```mesh.modifier.subdivision.CatmullClarkModifier```
 
 related to: ```mesh.modifier.subdivision.DooSabinModifier```
 
+https://graphics.pixar.com/opensubdiv/docs/subdivision_surfaces.html
+
 **Subdivision Surfaces (Part 1 & 2):**
 
 * [Subdivision Surfaces Part 1](https://www.youtube.com/watch?v=9uscFr2Hht0&t=443s)
