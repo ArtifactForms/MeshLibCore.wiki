@@ -287,4 +287,16 @@ https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/simple_defor
 * **PixelateModifier:** Pixelates the mesh.
 * **TessellateModifier:** Tessellates the mesh into smaller polygons.
 * **TwistModifier:** Twists the mesh along a specified axis.
+
+## Mouse Locking**  
+A critical feature for FPS-style controls is locking the mouse to the center of the screen and
+hiding the cursor during gameplay. This is achieved through the `input.center()` method, which
+recenters the mouse every frame. 
+
+This approach is standard in FPS games because it ensures the player’s view is not disrupted by
+reaching the edges of the screen. Without mouse locking, gameplay could feel constrained or clunky,
+as players would need to constantly reset their cursor position manually.
+
+https://discourse.processing.org/t/solved-creating-fps-like-mouse-detection/11946
+https://discourse.processing.org/t/problem-with-robot-cursor/2046/2
  
