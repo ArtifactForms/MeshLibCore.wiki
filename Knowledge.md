@@ -318,7 +318,4 @@ Perlin noise is a form of coherent noise, characterized by gradual changes betwe
 - **Amplitude:** Refers to the vertical scale, represented on the y-axis, which determines the height or intensity of the noise.
 - **Frequency:** Relates to the horizontal scale, represented on the x-axis, which controls the level of detail or repetition in the noise pattern.
 
-A single noise function often produces results that lack detail and appear overly smooth. To add complexity and richness to terrains, such as mountains, multiple layers of noise are combined. This technique, known as fractal noise, creates more detailed and realistic landscapes by blending noise at different frequencies and amplitudes.
-
-
- 
+A single noise function often produces results that lack detail and appear overly smooth. To add complexity and richness to terrains, such as mountains, multiple layers of noise are combined. This technique, known as fractal noise, creates more detailed and realistic landscapes by blending noise at different frequencies and amplitudes. 
