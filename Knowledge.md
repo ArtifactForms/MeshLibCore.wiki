@@ -318,4 +318,25 @@ Perlin noise is a form of coherent noise, characterized by gradual changes betwe
 - **Amplitude:** Refers to the vertical scale, represented on the y-axis, which determines the height or intensity of the noise.
 - **Frequency:** Relates to the horizontal scale, represented on the x-axis, which controls the level of detail or repetition in the noise pattern.
 
-A single noise function often produces results that lack detail and appear overly smooth. To add complexity and richness to terrains, such as mountains, multiple layers of noise are combined. This technique, known as fractal noise, creates more detailed and realistic landscapes by blending noise at different frequencies and amplitudes. 
+A single noise function often produces results that lack detail and appear overly smooth. To add complexity and richness to terrains, such as mountains, multiple layers of noise are combined. This technique, known as fractal noise, creates more detailed and realistic landscapes by blending noise at different frequencies and amplitudes.
+
+## Texture Filter Modes
+
+Processing does not natively support texture filter modes, which posed a challenge for integrating filter modes into the engine. To implement this feature, I had to work around this limitation by directly accessing Processing's OpenGL graphics context through my custom graphics context.
+
+To abstract filter modes and make them easier to use, I introduced the FilterMode enum, which includes commonly used values: Point, Linear, Bilinear, and Trilinear. These modes are mapped to corresponding internal values used by Processing (Processing version 3.3.7):
+
+* Point → 2
+* Linear → 3
+* Bilinear → 4
+* Trilinear → 5 
+
+This approach ensures that the engine can provide a clear and consistent way to specify filter modes, enhancing flexibility and usability.
+
+For additional context and details, you can explore the following Stack Overflow discussions:
+
+    [Upscaling an image using nearest neighbor in Processing](https://stackoverflow.com/questions/62133567/upscaling-an-image-using-nearest-neighbor-in-processing)
+    [How can I achieve noSmooth() with the P3D renderer](https://stackoverflow.com/questions/43077189/how-can-i-achieve-nosmooth-with-the-p3d-renderer)
+
+@see processing.opengl.Texture
+
