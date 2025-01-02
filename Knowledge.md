@@ -300,4 +300,16 @@ as players would need to constantly reset their cursor position manually.
 https://discourse.processing.org/t/solved-creating-fps-like-mouse-detection/11946
 
 https://discourse.processing.org/t/problem-with-robot-cursor/2046/2
+
+## Procedural Landmass Generation
+
+Procedural Landmass Generation (E01: Introduction)
+
+https://www.youtube.com/watch?v=wbpMiKiSKm8&list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3
+
+**Regular Noise**
+This type of noise generates random values between 0 and 1 without any correlation between neighboring points. It results in a completely chaotic pattern, lacking smooth transitions or recognizable structure.
+
+**Perlin Noise**
+Perlin noise is a form of coherent noise, characterized by gradual changes between values. Unlike regular noise, neighboring points are smoothly correlated, creating natural and continuous patterns. When visualized as a slice, Perlin noise resembles mountainous terrain with rolling hills and valleys, making it ideal for generating organic textures and landscapes.
  
