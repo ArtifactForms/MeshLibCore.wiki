@@ -336,6 +336,7 @@ This approach ensures that the engine can provide a clear and consistent way to 
 For additional context and details, you can explore the following Stack Overflow discussions:
 
     [Upscaling an image using nearest neighbor in Processing](https://stackoverflow.com/questions/62133567/upscaling-an-image-using-nearest-neighbor-in-processing)
+
     [How can I achieve noSmooth() with the P3D renderer](https://stackoverflow.com/questions/43077189/how-can-i-achieve-nosmooth-with-the-p3d-renderer)
 
 @see processing.opengl.Texture
