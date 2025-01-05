@@ -11,6 +11,10 @@ https://gamedev.stackexchange.com/questions/191696/how-can-i-set-up-a-3d-camera-
 
 https://www.reddit.com/r/gamedev/comments/ibskyu/found_out_enter_the_gungeon_is_actually_3d_how/
 
+Enter The Gungeon Camera Logic Analysis
+
+https://www.youtube.com/watch?v=9VD8ivDRccU
+
 ## Dungeon Creation
 
 https://www.boristhebrave.com/2019/07/28/dungeon-generation-in-enter-the-gungeon/
