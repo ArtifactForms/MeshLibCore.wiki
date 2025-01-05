@@ -9,3 +9,7 @@ https://www.reddit.com/r/gamedev/comments/ibskyu/found_out_enter_the_gungeon_is_
 https://www.boristhebrave.com/2019/07/28/dungeon-generation-in-enter-the-gungeon/
 
 https://80.lv/articles/studying-dungeon-generation-in-enter-the-gungeon/
+
+## General
+
+https://www.gamedeveloper.com/design/building-i-enter-the-gungeon-i-s-dungeon-climbing-spin-off-i-exit-the-gungeon-i-?utm_source=chatgpt.com
