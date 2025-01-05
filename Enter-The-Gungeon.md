@@ -7,3 +7,5 @@ https://www.reddit.com/r/gamedev/comments/ibskyu/found_out_enter_the_gungeon_is_
 ## Dungeon Creation
 
 https://www.boristhebrave.com/2019/07/28/dungeon-generation-in-enter-the-gungeon/
+
+https://80.lv/articles/studying-dungeon-generation-in-enter-the-gungeon/
