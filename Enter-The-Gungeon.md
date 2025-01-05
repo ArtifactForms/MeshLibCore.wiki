@@ -1,5 +1,8 @@
 ## Camera Technique
 
+[@DodgeRollGames](https://x.com/DodgeRollGames)
+[30. Apr. 2015](https://x.com/DodgeRollGames/status/593625936131653632)
+
 "Behind the scenes look at how we give Gungeon a sense of depth. basically the whole game is just secretly secretly 3d"
 
 ![CDz7jp9WEAEMcpw](https://github.com/user-attachments/assets/48c37a23-5038-49e0-92d5-419c105f9a6c)
