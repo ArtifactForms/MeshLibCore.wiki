@@ -1,6 +1,7 @@
 ## Camera Technique
 
 "Behind the scenes look at how we give Gungeon a sense of depth. basically the whole game is just secretly secretly 3d"
+
 ![CDz7jp9WEAEMcpw](https://github.com/user-attachments/assets/48c37a23-5038-49e0-92d5-419c105f9a6c)
 
 https://gamedev.stackexchange.com/questions/191696/how-can-i-set-up-a-3d-camera-for-a-top-down-game-like-enter-the-gungeon
