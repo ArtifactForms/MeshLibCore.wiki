@@ -346,4 +346,5 @@ For additional context and details, you can explore the following Stack Overflow
 - **Distance culling**
 - **Frustum culling**
 - **Occlusion culling**
+- **Backface culling**
 
