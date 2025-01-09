@@ -341,3 +341,9 @@ For additional context and details, you can explore the following Stack Overflow
 
 @see processing.opengl.Texture
 
+## Culling
+
+- **Distance culling**
+- **Frustum culling**
+- **Occlusion culling**
+
