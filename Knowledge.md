@@ -348,3 +348,7 @@ For additional context and details, you can explore the following Stack Overflow
 - **Occlusion culling**
 - **Backface culling**
 
+## Worley noise
+
+https://en.wikipedia.org/wiki/Worley_noise
+
