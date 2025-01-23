@@ -352,3 +352,16 @@ For additional context and details, you can explore the following Stack Overflow
 
 https://en.wikipedia.org/wiki/Worley_noise
 
+## TPF Fluctuations
+
+Understanding TPF Fluctuations
+
+TPF (Time Per Frame) represents the time elapsed between consecutive frames in a game or simulation. It directly influences movement, physics calculations, and other time-dependent operations. Fluctuations in TPF can occur due to performance bottlenecks, background processes, or inconsistent hardware performance, leading to noticeable issues such as jerky movement, erratic camera behavior, or unstable physics.
+
+To mitigate the impact of TPF fluctuations:
+1. **Clamp the TPF**: Set a maximum value to avoid large jumps in calculations during frame drops or pauses. For example, clamping TPF to 1/30 seconds ensures stability in extreme cases.
+2. **Smooth Values**: Use techniques like linear interpolation (lerp) to smooth rapid changes in input or movement caused by fluctuating TPF.
+3. **Debugging**: Monitor TPF over time to identify performance bottlenecks and optimize problematic areas of your code.
+
+By handling TPF fluctuations carefully, you can ensure smoother gameplay and better user experience even under varying conditions.
+
