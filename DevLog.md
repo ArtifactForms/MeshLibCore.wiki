@@ -1,5 +1,7 @@
 # Dev Log
 
+**Date:** 2025-01-24
+
 ## Adding Backface Culling to the Voxel Engine
 
 Today, I continued optimizing the voxel engine and added backface culling to improve rendering performance. 
