@@ -37,3 +37,13 @@ By enabling face culling, only the outer faces of the objects are rendered, sign
 ![engine_voxel_24_01_2025_1](https://github.com/user-attachments/assets/3c7e7fac-b3cc-491e-a3fa-4b9bbd73e689)
 
 ![engine_voxel_24_01_2025_2](https://github.com/user-attachments/assets/c7cf3ff0-09af-498f-ba4d-ff1191e13b65)
+
+**Date:** 2025-01-24
+
+## Showcase
+
+![engine_voxel_24_01_2025_3](https://github.com/user-attachments/assets/9e2dddec-611e-4b38-8f9b-9dcdb3fced4b)
+
+![engine_voxel_24_01_2025_4](https://github.com/user-attachments/assets/d483b895-9d82-4850-a75e-21c42c6c8877)
+
+
