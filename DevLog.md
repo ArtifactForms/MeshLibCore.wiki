@@ -33,3 +33,7 @@ public void disableFaceCulling() {
 ```
 
 By enabling face culling, only the outer faces of the objects are rendered, significantly reducing the number of rendered polygons. This is especially useful in voxel-based systems where many internal faces are hidden and unnecessary for rendering.
+
+![engine_voxel_24_01_2025_1](https://github.com/user-attachments/assets/3c7e7fac-b3cc-491e-a3fa-4b9bbd73e689)
+
+![engine_voxel_24_01_2025_2](https://github.com/user-attachments/assets/c7cf3ff0-09af-498f-ba4d-ff1191e13b65)
