@@ -107,7 +107,7 @@ Now fly around above your terrain and use `//drain` with a suitable radius. In t
 
  Repeat this step as long as the water above the terrain is completely gone. This step might take a while depending on the size of your project.
 
-![Uploading blender_to_minecraft_14.png…]()
+![blender_to_minecraft_14](https://github.com/user-attachments/assets/a9aa2fb4-dbd5-4e2f-bcc0-ffbe55007eef)
 
 After this step we should have only water blocks left 'inside' the terrain structure, cause drain only removes  blocks connected to the starting position. You can check this in spectator mode.
 
