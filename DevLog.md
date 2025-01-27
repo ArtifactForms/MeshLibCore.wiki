@@ -46,6 +46,15 @@ The following image shows the result. Compared to the original textures without 
 
 ![procedural_textures_3_hue_shifting](https://github.com/user-attachments/assets/67dbf508-2022-4025-9d14-abb89100e7a0)
 
+This approach is effective but still quite basic, as we are only shifting in one direction.
+Anyone familiar with the technique of hue shifting, commonly used in pixel art, knows that shifting typically occurs in both directions from the base color. This depends on whether the color is being adjusted for highlights/bright areas or for darker/shadowed areas. Additionally, saturation and brightness are often incorporated into the process for more nuanced results.
+
+We currently use six steps, one for each side of the cube:
+
+```
+0 1 2 3 4 5
+```
+
 **Date:** 2025-01-27
 
 ## Why All This? The Inspiration Behind
