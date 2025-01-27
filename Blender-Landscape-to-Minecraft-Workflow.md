@@ -1,8 +1,8 @@
 November 25 2020
 
-## Blender landscape to Mincraft workflow
+## Blender Landscape to Minecraft Workflow
 
-In this tutorial i will go over the complete process of bringing blender terrain to Minecraft.
+In this tutorial, I will walk you through the complete process of bringing terrain created in Blender into Minecraft.
 
 Minecraft version: 1.16.4  
 Blender version: 2.90.1
