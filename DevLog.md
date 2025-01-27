@@ -1,5 +1,15 @@
 # Dev Log
 
+**Date:** 2025-01-27
+
+## Why All This? The Inspiration Behind
+
+Minecraft has always been more than just a game to me—it was a creative playground where I could build, experiment, and push the limits of what’s possible. While the game’s sandbox kept me hooked, I quickly found myself drawn to coding plugins and tools that could enhance the building experience. I became part of two large build teams, collaborating on massive projects and learning how to optimize workflows in the builder scene. 
+
+Over time, procedural content creation became my obsession. I was fascinated by how automation could speed up map generation and bring complex terrains and structures to life. When I hit limitations in tools like *drubu*, I didn’t stop—I coded my own voxelizer capable of processing massive OBJ-based terrains, scaling up to 4k maps and beyond. This journey has taught me so much, and I’ve built a personal library of tools, plugins, and knowledge over the years.
+
+Now, I feel it’s time to bring all of this together. My goal is to create a voxel engine and build tool that combines everything I’ve learned—procedural generation, large-scale voxelization, and workflow optimization—to turn ambitious ideas into reality.
+
 **Date:** 2025-01-24
 
 ## Adding Backface Culling to the Voxel Engine
@@ -49,17 +59,3 @@ https://forum.processing.org/one/topic/disable-backface-culling.html
 ![engine_voxel_24_01_2025_4](https://github.com/user-attachments/assets/d483b895-9d82-4850-a75e-21c42c6c8877)
 
 ![engine_voxel_24_01_2025_5](https://github.com/user-attachments/assets/acdcfccc-6d84-4562-85af-7fb336285647)
-
-**Date:** 2025-01-27
-
-## Why All This? The Inspiration Behind
-
-Minecraft has always been more than just a game to me—it was a creative playground where I could build, experiment, and push the limits of what’s possible. While the game’s sandbox kept me hooked, I quickly found myself drawn to coding plugins and tools that could enhance the building experience. I became part of two large build teams, collaborating on massive projects and learning how to optimize workflows in the builder scene. 
-
-Over time, procedural content creation became my obsession. I was fascinated by how automation could speed up map generation and bring complex terrains and structures to life. When I hit limitations in tools like *drubu*, I didn’t stop—I coded my own voxelizer capable of processing massive OBJ-based terrains, scaling up to 4k maps and beyond. This journey has taught me so much, and I’ve built a personal library of tools, plugins, and knowledge over the years.
-
-Now, I feel it’s time to bring all of this together. My goal is to create a voxel engine and build tool that combines everything I’ve learned—procedural generation, large-scale voxelization, and workflow optimization—to turn ambitious ideas into reality.
-
-
-
-
