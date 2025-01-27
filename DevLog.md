@@ -16,6 +16,20 @@ The texture size is flexible, and I’m currently using 128px x 128px for each b
 
 ![procedural_textures_1](https://github.com/user-attachments/assets/f33a14fc-13f9-45e7-bcb7-89177152c939)
 
+In the next image, we can see a scene without the noise overlay.
+
+![procedural_textures_2](https://github.com/user-attachments/assets/e63dc249-8197-4d35-a6dc-bae9480a03c2)
+
+The brightness variations of the individual block textures are created using an alpha overlay:
+
+```java
+// Fake light
+g2d.setColor(new Color(0, 0, 0, 255 / 6 * col));
+g2d.fillRect(baseX, baseY, tileSize, tileSize);
+```
+
+To make things visually more appealing, I’m planning to experiment with hue shifting for the shadows today. Is it necessary? Not really, but it’s a nice-to-have feature, and it’s fun—so why not? Let’s see where this goes!
+
 **Date:** 2025-01-27
 
 ## Why All This? The Inspiration Behind
