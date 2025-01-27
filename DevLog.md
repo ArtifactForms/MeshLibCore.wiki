@@ -55,6 +55,12 @@ We currently use six steps, one for each side of the cube:
 0 1 2 3 4 5
 ```
 
+This means that our base color lies somewhere in between, ideally in the center.
+For columns 0, 1, 2, the hue is shifted toward yellow on the color wheel,
+and for columns 3, 4, 5, the hue is shifted toward purple.
+
+0 1 2 <- Hue towards yellow (base color) Hue towards purple -> 3 4 5
+
 **Date:** 2025-01-27
 
 ## Why All This? The Inspiration Behind
