@@ -61,6 +61,10 @@ and for columns 3, 4, 5, the hue is shifted toward purple.
 
 0 1 2 <- Hue towards yellow (base color) Hue towards purple -> 3 4 5
 
+The final image demonstrates hue shifting in two directions with adjustments to both brightness and saturation. While this is still in the experimental phase and requires further fine-tuning and customization, it's a promising start and was an enjoyable process.
+
+![procedural_textures_4_hue_shifting](https://github.com/user-attachments/assets/c811a09a-204e-4829-9323-883d2852b101)
+
 **Date:** 2025-01-27
 
 ## Why All This? The Inspiration Behind
