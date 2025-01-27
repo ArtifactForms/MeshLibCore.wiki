@@ -31,6 +31,7 @@ g2d.fillRect(baseX, baseY, tileSize, tileSize);
 To make things visually more appealing, I’m planning to experiment with hue shifting for the shadows today. Is it necessary? Not really, but it’s a nice-to-have feature, and it’s fun—so why not? Let’s see where this goes!
 
 **Initial Approach**
+
 We start with a simple approach: shifting the hue values by a specific degree for each column.
 Currently, the hue is shifted by 15 degrees per column.
 
