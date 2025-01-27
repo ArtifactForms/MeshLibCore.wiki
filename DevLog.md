@@ -2,6 +2,22 @@
 
 **Date:** 2025-01-27
 
+## Procedural Textures
+
+Let’s talk a bit about the textures I’m currently using.
+
+To keep things simple, I decided to create all block textures procedurally. For this, I’m using a texture atlas. Each block type is assigned a base color, and each block gets its own row in the atlas. Within each row, six different brightness levels of the block texture are generated. This allows each face of a block to be assigned a specific texture, simulating directional lighting.
+
+Additionally, there’s an option to render an informational overlay that displays the row, column, and block type. This makes debugging UV coordinates and face-to-texture assignments much easier.
+
+There’s also an option to add a 16x16 noise overlay to the textures, which adds a bit more detail. For now, this means I don’t need to worry too much about designing textures; I simply choose a color.
+
+The texture size is flexible, and I’m currently using 128px x 128px for each block texture, with the noise overlay being 16x16 and scaled accordingly. The following image shows an example scene with noise and the informational overlay enabled.
+
+![procedural_textures_1](https://github.com/user-attachments/assets/f33a14fc-13f9-45e7-bcb7-89177152c939)
+
+**Date:** 2025-01-27
+
 ## Why All This? The Inspiration Behind
 
 Minecraft has always been more than just a game to me—it was a creative playground where I could build, experiment, and push the limits of what’s possible. While the game’s sandbox kept me hooked, I quickly found myself drawn to coding plugins and tools that could enhance the building experience. I became part of two large build teams, collaborating on massive projects and learning how to optimize workflows in the builder scene. 
