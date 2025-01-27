@@ -30,6 +30,21 @@ g2d.fillRect(baseX, baseY, tileSize, tileSize);
 
 To make things visually more appealing, I’m planning to experiment with hue shifting for the shadows today. Is it necessary? Not really, but it’s a nice-to-have feature, and it’s fun—so why not? Let’s see where this goes!
 
+**Initial Approach**
+We start with a simple approach: shifting the hue values by a specific degree for each column.
+Currently, the hue is shifted by 15 degrees per column.
+
+```java
+private Color shiftHue(Color color, float shiftDegrees) {
+    float[] hsb = Color.RGBtoHSB(color.getRed(), color.getGreen(), color.getBlue(), null);
+    float shiftedHue = (hsb[0] + shiftDegrees / 360f) % 1f;
+    return Color.getHSBColor(shiftedHue, hsb[1], hsb[2]);
+}
+```
+The following image shows the result. Compared to the original textures without hue shifting, there is already a significant visual difference.
+
+![procedural_textures_3_hue_shifting](https://github.com/user-attachments/assets/67dbf508-2022-4025-9d14-abb89100e7a0)
+
 **Date:** 2025-01-27
 
 ## Why All This? The Inspiration Behind
