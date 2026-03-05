@@ -1,5 +1,105 @@
 # Dev Log
 
+**Date:** 2026-03-05
+
+## Chunk Render Distance Optimization (Square vs Circular)
+
+When rendering chunks in the voxel world, only chunks within a defined
+**render distance** from the player are drawn.
+
+Initially, the render distance was implemented using a **square area
+check**.
+
+### Square Render Distance Implementation
+
+``` java
+private boolean isWithinRenderDistance(Chunk chunk) {
+    int playerChunkX = getPlayerChunkX();
+    int playerChunkZ = getPlayerChunkZ();
+
+    int dx = Math.abs(chunk.getChunkX() - playerChunkX);
+    int dz = Math.abs(chunk.getChunkZ() - playerChunkZ);
+
+    return dx <= renderDistance && dz <= renderDistance;
+}
+```
+
+This method checks whether the chunk lies within a square centered on
+the player.
+
+Example:
+
+-   `renderDistance = 16`
+-   Total chunks rendered: **1089**
+
+This happens because the rendered region is a **(2r + 1) × (2r + 1)
+grid**:
+
+    (2 * 16 + 1)^2 = 33^2 = 1089 chunks
+
+While simple to compute, this approach renders many chunks that lie far
+away diagonally and are often unnecessary.
+
+------------------------------------------------------------------------
+
+### Circular Render Distance Optimization
+
+To improve efficiency, the render check was changed to a **circular
+distance test** using the squared distance formula.
+
+``` java
+return dx * dx + dz * dz <= renderDistance * renderDistance;
+```
+
+This uses the equation of a circle:
+
+    x² + z² ≤ r²
+
+Benefits of this approach:
+
+-   The rendered area more closely matches the actual visible distance
+    from the player.
+-   Diagonal chunks outside the circular radius are no longer rendered.
+-   No expensive square root calculation is required (squared distance
+    comparison).
+
+------------------------------------------------------------------------
+
+### Result
+
+With the same render distance:
+
+-   `renderDistance = 16`
+
+Chunk count reduced from:
+
+    1089 chunks (square)
+
+to approximately:
+
+    ~797 chunks (circle)
+
+This significantly reduces the number of rendered chunks and therefore:
+
+-   lowers draw calls
+-   reduces mesh processing
+-   improves overall rendering performance
+
+------------------------------------------------------------------------
+
+### Conclusion
+
+Using a **circular render distance check** instead of a square grid
+reduces the number of rendered chunks by roughly **27%** while
+maintaining the same effective viewing radius.
+
+This is a simple but effective optimization for voxel engines and
+chunk-based worlds.
+
+<img width="1920" height="1080" alt="grafik" src="https://github.com/user-attachments/assets/3a75dd71-51f4-47ad-bd87-0c2afcbd661a" />
+
+<img width="1920" height="1080" alt="grafik" src="https://github.com/user-attachments/assets/ed52be1f-e710-4648-9ab3-77e2e66a6bd6" />
+
 **Date:** 2025-01-27
 
 ## Procedural Textures
@@ -124,3 +224,4 @@ https://forum.processing.org/one/topic/disable-backface-culling.html
 ![engine_voxel_24_01_2025_4](https://github.com/user-attachments/assets/d483b895-9d82-4850-a75e-21c42c6c8877)
 
 ![engine_voxel_24_01_2025_5](https://github.com/user-attachments/assets/acdcfccc-6d84-4562-85af-7fb336285647)
+
